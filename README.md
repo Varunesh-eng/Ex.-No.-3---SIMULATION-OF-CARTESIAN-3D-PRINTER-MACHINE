@@ -1,5 +1,5 @@
 # Ex. No.  - SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE
-### DATE: 30/11/2026
+### DATE: 26012440
 
 ## AIM:
 ### To simulate the construction of cartesian 3D printer and to get in-depth knowledge of mechatronics of cartesian 3D printers.
@@ -47,8 +47,8 @@
 
 ![277963612-9e815f46-cb41-4ac5-ad2b-33c016146821](https://github.com/user-attachments/assets/4aa92661-e16c-4ddb-9def-b06f8fe6b7b1)
 
-### Name: Abhilash B
-### Register Number:26017628
+### Name: VARUNESH.J
+### Register Number:26012440
 
 ## Result: 
 ### Thus the simulation on construction of cartesian 3D printer is completed & movement of axis along X, Y, & Z has been studied.
